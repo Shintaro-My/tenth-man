@@ -104,15 +104,15 @@ Na instalação manual, o comando é `/council`; os nomes dos agentes não têm 
 
 O presidente propõe `light` para uma pergunta pequena e `standard` nos demais casos. Ao aprovar o plano, você pode escolher um preset ou alterar qualquer assento.
 
-O décimo homem roda no mesmo modelo que o membro com maior capacidade de raciocínio. A classificação vem de resultados medidos, não de números de versão; as colunas “Décimo homem” abaixo refletem essa classificação em outubro de 2026. Quando a posição de um modelo novo é desconhecida, o presidente pergunta a você. Para usar outro modelo, diga isso ao dar a aprovação.
+O décimo homem roda no mesmo modelo que o membro com maior capacidade de raciocínio. A classificação vem de resultados medidos, não de números de versão; as colunas “Décimo homem” abaixo refletem essa classificação em dezembro de 2026. Quando a posição de um modelo novo é desconhecida, o presidente pergunta a você. Para usar outro modelo, diga isso ao dar a aprovação.
 
 ### Codex
 
 | Preset | Membros votantes | Décimo homem | Execuções por rodada |
 |---|---|---|---|
-| `light` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 Esses padrões usam apenas modelos disponibilizados pelo host do Codex e pela conta atuais. O presidente informa os modelos indisponíveis e nunca substitui um deles sem avisar. Se o limite de concorrência do host for menor que o número de assentos do conselho, os agentes rodam em levas a partir do mesmo briefing, sem alterações; nenhuma contagem é feita até que todos terminem.
 
