@@ -130,7 +130,7 @@ cp agents/seat-*.md ~/.claude/agents/
 
 Claude 外掛程式在 `agents/` 中包含六個不綁定角色的席位代理。每次執行的角色（成員或第十人）由任務說明指定。
 
-截至 2026 年 11 月，Fable 指 Fable 5.2，它仍是推理能力最強的成員。`seat-fable-5-1` 固定使用上一代的 Fable 5.1。任何預設組合都不包含它；若要將它加為投票成員，請在核准計畫時說明。
+截至 2026 年 12 月，Fable 指 Fable 5.2，Opus 指 Opus 5.6，Sonnet 指 Sonnet 5.6。Fable 仍是推理能力最強的成員。`seat-fable-5-1` 固定使用上一代的 Fable 5.1。任何預設組合都不包含它；若要將它加為投票成員，請在核准計畫時說明。
 
 ### 加入 Claude 模型
 

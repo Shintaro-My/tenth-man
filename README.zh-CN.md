@@ -130,7 +130,7 @@ cp agents/seat-*.md ~/.claude/agents/
 
 Claude 插件在 `agents/` 中包含六个不绑定角色的席位代理。每次运行的角色（成员或第十人）由任务说明指定。
 
-截至 2026 年 11 月，Fable 指 Fable 5.2，它仍是推理能力最强的成员。`seat-fable-5-1` 固定使用上一代的 Fable 5.1。任何预设都不包含它；如需将它加为投票成员，请在批准计划时说明。
+截至 2026 年 12 月，Fable 指 Fable 5.2，Opus 指 Opus 5.6，Sonnet 指 Sonnet 5.6。Fable 仍是推理能力最强的成员。`seat-fable-5-1` 固定使用上一代的 Fable 5.1。任何预设都不包含它；如需将它加为投票成员，请在批准计划时说明。
 
 ### 添加 Claude 模型
 
