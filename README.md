@@ -124,16 +124,16 @@ The chair proposes `light` for a small question and `standard` otherwise. You ca
 when approving the plan.
 
 The tenth man runs on the same model as the strongest-reasoning member. The ranking comes from measured results, not
-from version numbers; the tenth-man columns below reflect it as of October 2026. When a new model's rank is unknown,
+from version numbers; the tenth-man columns below reflect it as of December 2026. When a new model's rank is unknown,
 the chair asks you. To use another model, say so at the go-ahead.
 
 ### Codex
 
 | Preset | Voting members | Tenth man | Runs per round |
 |---|---|---|---|
-| `light` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 These defaults use only models exposed by the current Codex host and account. The chair reports unavailable models and
 never silently substitutes one. If the host's concurrency limit is smaller than the council, seats run in waves from

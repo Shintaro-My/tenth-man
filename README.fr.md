@@ -104,15 +104,15 @@ Installée manuellement, la commande est `/council` ; les noms des agents n'ont 
 
 La présidence propose `light` pour une petite question et `standard` dans les autres cas. Vous pouvez choisir un préréglage ou modifier l'attribution de n'importe quel siège lorsque vous approuvez le plan.
 
-Le dixième homme utilise le même modèle que le membre doté des meilleures capacités de raisonnement. Ce classement repose sur des résultats mesurés, et non sur les numéros de version ; les colonnes « Dixième homme » ci-dessous le reflètent tel qu'il était en octobre 2026. Lorsque le rang d'un nouveau modèle est inconnu, la présidence vous le demande. Pour utiliser un autre modèle, indiquez-le au moment de donner votre feu vert.
+Le dixième homme utilise le même modèle que le membre doté des meilleures capacités de raisonnement. Ce classement repose sur des résultats mesurés, et non sur les numéros de version ; les colonnes « Dixième homme » ci-dessous le reflètent tel qu'il était en décembre 2026. Lorsque le rang d'un nouveau modèle est inconnu, la présidence vous le demande. Pour utiliser un autre modèle, indiquez-le au moment de donner votre feu vert.
 
 ### Codex
 
 | Préréglage | Membres votants | Dixième homme | Exécutions par tour |
 |---|---|---|---|
-| `light` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 Ces valeurs par défaut n'utilisent que les modèles proposés par l'hôte Codex et le compte actuels. La présidence signale les modèles indisponibles et ne les remplace jamais en silence. Si l'hôte autorise moins d'exécutions simultanées que le conseil ne compte de sièges, les agents des sièges s'exécutent par vagues à partir du même brief inchangé ; aucun décompte n'a lieu avant que tous les sièges aient répondu.
 

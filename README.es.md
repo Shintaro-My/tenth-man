@@ -104,15 +104,15 @@ Con la instalación manual, el comando es `/council`; los nombres de los agentes
 
 El presidente propone `light` para una pregunta pequeña y `standard` en los demás casos. Al aprobar el plan, puedes elegir un preset o cambiar cualquier puesto.
 
-El décimo hombre usa el mismo modelo que el miembro con mayor capacidad de razonamiento. El orden se basa en resultados medidos, no en los números de versión; las columnas “Décimo hombre” de las tablas siguientes reflejan esa clasificación en octubre de 2026. Cuando no se conoce la posición de un modelo nuevo, el presidente te pregunta. Para usar otro modelo, indícalo al dar tu aprobación.
+El décimo hombre usa el mismo modelo que el miembro con mayor capacidad de razonamiento. El orden se basa en resultados medidos, no en los números de versión; las columnas “Décimo hombre” de las tablas siguientes reflejan esa clasificación en diciembre de 2026. Cuando no se conoce la posición de un modelo nuevo, el presidente te pregunta. Para usar otro modelo, indícalo al dar tu aprobación.
 
 ### Codex
 
 | Preset | Miembros con voto | Décimo hombre | Ejecuciones por ronda |
 |---|---|---|---|
-| `light` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 Estos valores predeterminados solo usan los modelos que ofrecen el host de Codex y la cuenta actuales. El presidente informa de los modelos no disponibles y nunca sustituye uno sin avisar. Si el límite de concurrencia del host es menor que el número de puestos del consejo, los agentes se ejecutan en tandas con las mismas instrucciones sin cambios; no se hace ningún recuento hasta que terminan todos.
 

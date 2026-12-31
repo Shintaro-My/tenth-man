@@ -104,15 +104,15 @@ cp agents/seat-*.md ~/.claude/agents/
 
 問題較小時，主席會建議 `light`，其他情況則建議 `standard`。核准計畫時，你可以選擇預設組合，也可以變更任何席位。
 
-第十人使用與推理能力最強的成員相同的模型。這個排名依據實測結果，而不是版本號碼；下表中的「第十人」欄反映的是 2026 年 10 月時的排名。新模型的排名未知時，主席會詢問你。若要使用其他模型，請在核准計畫、同意開始時說明。
+第十人使用與推理能力最強的成員相同的模型。這個排名依據實測結果，而不是版本號碼；下表中的「第十人」欄反映的是 2026 年 12 月時的排名。新模型的排名未知時，主席會詢問你。若要使用其他模型，請在核准計畫、同意開始時說明。
 
 ### Codex
 
 | 預設組合 | 投票成員 | 第十人 | 每輪執行次數 |
 |---|---|---|---|
-| `light` | GPT-6 Astra、GPT-6.1 Sol、GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra、GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol、GPT-6.1 Terra、GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 這些預設值只使用目前 Codex 主機和帳號提供的模型。主席會回報無法使用的模型，絕不會在未告知的情況下改用其他模型。如果主機的並行上限小於議事會的席位數，各席位會依據同一份未修改的任務說明分批執行；所有席位完成之前不會計票。
 

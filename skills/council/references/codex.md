@@ -6,28 +6,28 @@ depend on copying those profiles.
 
 ## Presets
 
-Use only models exposed by the current Codex host and account. These are the preferred presets as of October 2026:
+Use only models exposed by the current Codex host and account. These are the preferred presets as of December 2026:
 
 | Preset | Voting members | Tenth man | Runs per round |
 |---|---|---|---|
-| `light` | `gpt-6-astra`, `gpt-6.1-sol`, `gpt-6.1-terra` | `gpt-6-astra` | 4 |
-| `standard` (default) | `gpt-6-astra`, `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-sol` | `gpt-6-astra` | 5 |
-| `no-astra` | `gpt-6.1-sol`, `gpt-6.1-terra`, `gpt-6-sol` | `gpt-6.1-sol` | 4 |
+| `light` | `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-terra` | `gpt-6.3-astra` | 4 |
+| `standard` (default) | `gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6.1-sol` | `gpt-6.3-astra` | 5 |
+| `no-astra` | `gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6.1-sol` | `gpt-6.2-sol` | 4 |
 
-`gpt-6-astra` is the strongest-reasoning model in these presets. `gpt-6.1-sol` offers near-Astra performance on complex
-work, `gpt-6.1-terra` adds a fast perspective tuned for visual reasoning, computer use, scoped fixes, and clear writing,
-and `gpt-6-sol` retains a previous generation. This makes `gpt-6.1-sol` the default tenth man when Astra is excluded.
-Do not use `gpt-6-luna` as a voting member by default because it is intended for focused, high-volume work, but allow
-the user to choose it.
+`gpt-6.3-astra` is the strongest-reasoning model in these presets and needs Codex 0.177.0 or later. `gpt-6.2-sol` is the
+current Sol, a fast general model for coding and everyday work, `gpt-6.1-terra` is an efficient model that is strong at
+visual understanding and computer use, and `gpt-6.1-sol` retains the previous Sol generation. When Astra is excluded,
+`gpt-6.2-sol` is the default tenth man. Do not use `gpt-6-luna` as a voting member by default because it is intended for
+focused, high-volume work, but allow the user to choose it.
 
 ## Seat profiles
 
 | Custom agent | Model | Preset use |
 |---|---|---|
-| `seat_astra` | `gpt-6-astra` | member and default tenth man |
-| `seat_sol` | `gpt-6.1-sol` | member; tenth man in `no-astra` |
+| `seat_astra` | `gpt-6.3-astra` | member and default tenth man |
+| `seat_sol` | `gpt-6.2-sol` | member; tenth man in `no-astra` |
 | `seat_terra` | `gpt-6.1-terra` | member |
-| `seat_previous_sol` | `gpt-6-sol` | member for generation diversity |
+| `seat_previous_sol` | `gpt-6.1-sol` | member for generation diversity |
 | `seat_luna` | `gpt-6-luna` | optional lower-cost seat, not in a default preset |
 
 The profiles define the model, high reasoning effort, read-only council behavior, and disabled apps/plugins/memories.

@@ -104,15 +104,15 @@ Der manuell installierte Befehl lautet `/council`; bei den Namen der Agenten fü
 
 Der Vorsitz schlägt für eine kleine Frage `light` vor, sonst `standard`. Beim Freigeben des Plans können Sie ein Preset wählen oder die Besetzung jedes Sitzes ändern.
 
-Der zehnte Mann verwendet dasselbe Modell wie das Mitglied mit dem stärksten Schlussfolgerungsvermögen. Die Rangfolge beruht auf gemessenen Ergebnissen, nicht auf Versionsnummern; die Spalten „Zehnter Mann“ unten geben den Stand vom Oktober 2026 wieder. Ist der Rang eines neuen Modells unbekannt, fragt der Vorsitz Sie. Wenn Sie ein anderes Modell verwenden möchten, sagen Sie das bei der Freigabe.
+Der zehnte Mann verwendet dasselbe Modell wie das Mitglied mit dem stärksten Schlussfolgerungsvermögen. Die Rangfolge beruht auf gemessenen Ergebnissen, nicht auf Versionsnummern; die Spalten „Zehnter Mann“ unten geben den Stand vom Dezember 2026 wieder. Ist der Rang eines neuen Modells unbekannt, fragt der Vorsitz Sie. Wenn Sie ein anderes Modell verwenden möchten, sagen Sie das bei der Freigabe.
 
 ### Codex
 
 | Preset | Stimmberechtigte Mitglieder | Zehnter Mann | Ausführungen pro Runde |
 |---|---|---|---|
-| `light` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra | GPT-6 Astra | 4 |
-| `standard` | GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6 Astra | 5 |
-| `no-astra` | GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol | GPT-6.1 Sol | 4 |
+| `light` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | GPT-6.3 Astra | 4 |
+| `standard` | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.3 Astra | 5 |
+| `no-astra` | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol | GPT-6.2 Sol | 4 |
 
 Diese Standardwerte verwenden nur Modelle, die der aktuelle Codex-Host und das Konto bereitstellen. Der Vorsitz meldet nicht verfügbare Modelle und ersetzt nie stillschweigend eines durch ein anderes. Erlaubt der Host weniger gleichzeitige Ausführungen, als der Rat Sitze hat, werden die Sitze in Wellen mit demselben unveränderten Briefing ausgeführt; ausgezählt wird erst, wenn alle Sitze geantwortet haben.
 

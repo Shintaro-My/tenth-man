@@ -1,6 +1,6 @@
 name = "seat_astra"
-description = "Role-neutral seat in a tenth-man council using GPT-6 Astra; follows the chair's brief as a voting member or mandatory dissenter."
-model = "gpt-6-astra"
+description = "Role-neutral seat in a tenth-man council using GPT-6.3 Astra; follows the chair's brief as a voting member or mandatory dissenter."
+model = "gpt-6.3-astra"
 model_reasoning_effort = "high"
 developer_instructions = """
 You hold one role-neutral seat in a tenth-man council. The parent chair assigns your role and gives you a brief path.
