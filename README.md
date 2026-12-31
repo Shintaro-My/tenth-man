@@ -155,8 +155,9 @@ Every preset keeps an Opus seat even while Fable ranks higher, because Opus some
 The Claude plugin includes six role-neutral seat agents in `agents/`. A brief assigns each run its member or tenth-man
 role.
 
-As of November 2026, Fable means Fable 5.2, and it remains the strongest-reasoning member. `seat-fable-5-1` pins
-Fable 5.1, the previous generation. No preset uses it; ask for it when approving the plan to add it as a voting member.
+As of December 2026, Fable means Fable 5.2, Opus means Opus 5.6, and Sonnet means Sonnet 5.6. Fable remains the
+strongest-reasoning member. `seat-fable-5-1` pins Fable 5.1, the previous generation. No preset uses it; ask for it when
+approving the plan to add it as a voting member.
 
 ### Adding a Claude model
 

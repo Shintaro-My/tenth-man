@@ -130,7 +130,7 @@ Chaque préréglage conserve un siège Opus même lorsque Fable est mieux class�
 
 Le plugin Claude inclut dans `agents/` six agents pour les sièges, sans rôle prédéfini. Un brief attribue à chaque exécution son rôle de membre ou de dixième homme.
 
-En novembre 2026, Fable désigne Fable 5.2, qui reste le membre doté des meilleures capacités de raisonnement. `seat-fable-5-1` fixe Fable 5.1, la génération précédente. Aucun préréglage ne l'utilise ; pour l'ajouter comme membre votant, demandez-le lorsque vous approuvez le plan.
+En décembre 2026, Fable désigne Fable 5.2, Opus désigne Opus 5.6 et Sonnet désigne Sonnet 5.6. Fable reste le membre doté des meilleures capacités de raisonnement. `seat-fable-5-1` fixe Fable 5.1, la génération précédente. Aucun préréglage ne l'utilise ; pour l'ajouter comme membre votant, demandez-le lorsque vous approuvez le plan.
 
 ### Ajouter un modèle Claude
 

@@ -130,7 +130,7 @@ Todos os presets mantêm um assento do Opus mesmo quando o Fable está mais bem 
 
 O plugin do Claude inclui em `agents/` seis agentes sem papel fixo para ocupar os assentos. Um briefing atribui a cada execução o papel de membro ou de décimo homem.
 
-Em novembro de 2026, Fable corresponde ao Fable 5.2, que continua sendo o membro com maior capacidade de raciocínio. `seat-fable-5-1` fixa o Fable 5.1, a geração anterior. Nenhum preset o usa; para adicioná-lo como membro votante, peça isso ao aprovar o plano.
+Em dezembro de 2026, Fable corresponde ao Fable 5.2, Opus ao Opus 5.6 e Sonnet ao Sonnet 5.6. O Fable continua sendo o membro com maior capacidade de raciocínio. `seat-fable-5-1` fixa o Fable 5.1, a geração anterior. Nenhum preset o usa; para adicioná-lo como membro votante, peça isso ao aprovar o plano.
 
 ### Adicionar um modelo do Claude
 
